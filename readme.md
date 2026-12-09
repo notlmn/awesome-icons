@@ -84,7 +84,7 @@ Icons made out of CSS only (that are not downloadable).
 
 Usually a library or framework that lets you import other icon sets.
 
-- [Icon Library](https://github.com/andremendesferreira/icon-library#readme) - Search Lucide, Tabler, Feather, Bootstrap Icons and every emoji in one page, set size, stroke and color, copy clean SVG, and edit icons in the browser. ([Website](https://iconlibrary.io))
+- [Icon Library](https://github.com/andremendesferreira/icon-library#readme) - Search 35,000+ icons from 13 open-source sets (Lucide, Tabler, Phosphor, Bootstrap Icons, Heroicons, Simple Icons, Fluent Emoji and more) in one page, set size, stroke, color or animation, copy clean SVG, and edit icons in the browser. ([Website](https://iconlibrary.io))
 - Iconbuddy - A search engine to browse open source svg icons. ([Website](http://iconbuddy.com))
 - [Iconify Deign](https://github.com/iconify/iconify#readme) - Most popular icon sets in one framework containg over 200,000 open source vector icons. ([Website](https://iconify.design))
 - [React Icons](https://github.com/react-icons/react-icons#reamde) - Popular icon sets created especially for React projects. ([Website](https://react-icons.github.io/react-icons/))

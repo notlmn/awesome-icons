@@ -1,3 +1,7 @@
+NOTE: Due to the sheer number of AI-generated icon sets being created and proposed to be added here, curation has no longer been possible. This specific project is being archived and no longer being maintained. Others are free to copy and maintain their own copies if needed.
+
+---
+
 # Awesome Icons [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of awesome downloadable SVG/PNG/Font icon projects

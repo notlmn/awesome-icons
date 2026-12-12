@@ -21,6 +21,7 @@ NOTE: Due to the sheer number of AI-generated icon sets being created and propos
 
 General purpose icons used everywhere.
 
+- [Biskit](https://github.com/alekseevnn/biskit-icons#readme) - 1,360 line icons on a 24 px grid with smooth corners, as SVG, React and a Figma file. ([Website](https://biskit.design))
 - [Bootstrap Icons](https://github.com/twbs/icons#readme) - SVG icons custom designed and built for Bootstrap components. ([Website](https://icons.getbootstrap.com/))
 - [Boxicons](https://github.com/atisawd/boxicons#readme) - Simple vector iconset with 1000+ icons and 100+ logos. ([Website](https://boxicons.com/))
 - [Byte Size Icons](https://github.com/danklammer/bytesize-icons#readme) - Tiny style-controlled SVG iconset. ([Website](https://danklammer.com/bytesize-icons))
